@@ -1,1 +1,1 @@
-Welcome to the RepositoriesPattern wiki!
+[Click here](https://github.com/andersonef/RepositoriesPattern/wiki/Documentation) to see the docs!
